@@ -1,0 +1,57 @@
+-- 004_customer_addresses_carts.sql
+-- Group D: Customer delivery addresses and shopping carts
+
+CREATE TABLE IF NOT EXISTS addresses (
+  id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+  buyer_id BIGINT UNSIGNED NOT NULL,
+  label VARCHAR(60) NULL,
+  recipient_name VARCHAR(150) NOT NULL,
+  phone VARCHAR(20) NOT NULL,
+  line1 VARCHAR(255) NOT NULL,
+  line2 VARCHAR(255) NULL,
+  city VARCHAR(120) NOT NULL,
+  state_code VARCHAR(10) NOT NULL,
+  pincode VARCHAR(10) NOT NULL,
+  is_default BOOLEAN NOT NULL DEFAULT FALSE,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (id),
+  KEY idx_addresses_buyer (buyer_id, is_default),
+  CONSTRAINT fk_addresses_buyer
+    FOREIGN KEY (buyer_id) REFERENCES users (id)
+    ON DELETE CASCADE
+    ON UPDATE RESTRICT
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+CREATE TABLE IF NOT EXISTS carts (
+  id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+  buyer_id BIGINT UNSIGNED NOT NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (id),
+  UNIQUE KEY uq_carts_buyer_id (buyer_id),
+  CONSTRAINT fk_carts_buyer
+    FOREIGN KEY (buyer_id) REFERENCES users (id)
+    ON DELETE CASCADE
+    ON UPDATE RESTRICT
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+CREATE TABLE IF NOT EXISTS cart_items (
+  id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+  cart_id BIGINT UNSIGNED NOT NULL,
+  product_id BIGINT UNSIGNED NOT NULL,
+  quantity INT UNSIGNED NOT NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (id),
+  UNIQUE KEY uq_cart_items_cart_product (cart_id, product_id),
+  CONSTRAINT chk_cart_items_quantity_positive CHECK (quantity > 0),
+  CONSTRAINT fk_cart_items_cart
+    FOREIGN KEY (cart_id) REFERENCES carts (id)
+    ON DELETE CASCADE
+    ON UPDATE RESTRICT,
+  CONSTRAINT fk_cart_items_product
+    FOREIGN KEY (product_id) REFERENCES products (id)
+    ON DELETE CASCADE
+    ON UPDATE RESTRICT
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;

@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.*
+!.env.example
+private-uploads/
+coverage/
+dist/
+*.log
+*.dump
+*.bak
+*.sql.gz
+*.pem
+aminoweb_*.sql
+backups/

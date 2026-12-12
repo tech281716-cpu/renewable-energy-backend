@@ -1,0 +1,2060 @@
+{
+  "version": "local-v1",
+  "exportedAt": "2026-12-12T04:35:54.700Z",
+  "sourceDatabase": "aminoweb",
+  "schemaCapabilities": {
+    "wishlists": false,
+    "productReviews": false
+  },
+  "nonzeroReservedProducts": 0,
+  "totalReservedQty": 0,
+  "counts": {
+    "categories": 4,
+    "brands": 8,
+    "users": 3,
+    "sellerProfiles": 3,
+    "sellerCategories": 9,
+    "products": 30,
+    "productSpecifications": 120,
+    "productImages": 30,
+    "subsidySchemes": 0,
+    "productSubsidies": 0,
+    "assets": 30
+  },
+  "assets": [
+    {
+      "imageId": 11,
+      "productId": 28,
+      "objectKey": "products/28/a4acbe49-8957-4dc3-9cad-98ab42ceefa8.png",
+      "sha256": "fb4faa8ecbdf55af2c8f872087250a2e7bdb8d39bc95daf27ffea33b9fc4c349",
+      "sizeBytes": 2972
+    },
+    {
+      "imageId": 12,
+      "productId": 29,
+      "objectKey": "products/29/7579bb71-379d-4a67-93fd-f2c1fd5dddd4.png",
+      "sha256": "e23796ef11971eb850c96e45dae63ebecac064d71daa6710ec3830a1d517c3e9",
+      "sizeBytes": 2976
+    },
+    {
+      "imageId": 13,
+      "productId": 30,
+      "objectKey": "products/30/b5a8cd93-4aca-4f44-aa51-eead56fc750e.png",
+      "sha256": "41c0baab6341cab0b3be7963105c319d97f4f236d82f893955b93ad163eaa1d0",
+      "sizeBytes": 2998
+    },
+    {
+      "imageId": 14,
+      "productId": 31,
+      "objectKey": "products/31/58f1e16b-a558-4481-b600-f9ac12515a79.png",
+      "sha256": "cf782b69360d2a31414dfca45fc34edbac27e8747ae73b551635f9af2752fc56",
+      "sizeBytes": 3024
+    },
+    {
+      "imageId": 15,
+      "productId": 32,
+      "objectKey": "products/32/23ce0d52-40bf-4fe0-ae94-4c3ea8a83cdc.png",
+      "sha256": "a0e62a7b7bd58b0df50bdd4c2b6af904d5dc839d2239167c6b7fe05a55964177",
+      "sizeBytes": 2974
+    },
+    {
+      "imageId": 16,
+      "productId": 33,
+      "objectKey": "products/33/2eee57ec-e061-4628-b517-aa33aeb546fc.png",
+      "sha256": "2804b36ae5d63d7db6f8ac16c97ff18a17c01085aea2e056a60179be64364f66",
+      "sizeBytes": 2963
+    },
+    {
+      "imageId": 17,
+      "productId": 34,
+      "objectKey": "products/34/c120e6e0-2681-4d17-beca-d66431c8a7fb.png",
+      "sha256": "12666baa1d4f9e99dcbc9764e757ec98a77d6462b2fca249db837167f73cf081",
+      "sizeBytes": 3003
+    },
+    {
+      "imageId": 18,
+      "productId": 35,
+      "objectKey": "products/35/3146e26d-1ab3-404a-82d2-631e63046b4c.png",
+      "sha256": "d1ce1a52151ed1eabfc16cd35756bf4d4fdfc594a768ef49bde3cf4e2f0e25bd",
+      "sizeBytes": 3025
+    },
+    {
+      "imageId": 19,
+      "productId": 36,
+      "objectKey": "products/36/36028a4a-670c-4287-80d9-a316a7847aca.png",
+      "sha256": "98c95695807e26c48a0252f35c589002365b25e65b705b27f725416b1b2c1979",
+      "sizeBytes": 2973
+    },
+    {
+      "imageId": 20,
+      "productId": 37,
+      "objectKey": "products/37/f71a776e-fa5c-4736-aec9-3fd7d7a240e4.png",
+      "sha256": "b9a7ca34a3d640e6c2e9e71a91abc96a0dbebace50aa6a30f5ae2c711e2818bc",
+      "sizeBytes": 2971
+    },
+    {
+      "imageId": 21,
+      "productId": 38,
+      "objectKey": "products/38/4fa4c041-cdd3-41bd-bb1f-30c00c9f4008.png",
+      "sha256": "e40f41ff3cbc0f0680fa304b14a5d7c2a67f3249a696c7ff0720a3fd297007d8",
+      "sizeBytes": 2598
+    },
+    {
+      "imageId": 22,
+      "productId": 39,
+      "objectKey": "products/39/9e183638-5902-447f-b9ea-40bd20ba689c.png",
+      "sha256": "10eb483b73947892387d6a8d45b5bae5d0311187c8ac4b284f5acf394d5014af",
+      "sizeBytes": 2598
+    },
+    {
+      "imageId": 23,
+      "productId": 40,
+      "objectKey": "products/40/b856a706-730f-4b15-a752-7390e3c54b2e.png",
+      "sha256": "f416af8e265f5d65131783510ba9831caacb346a629de6785f6aee550a13ade2",
+      "sizeBytes": 2579
+    },
+    {
+      "imageId": 24,
+      "productId": 41,
+      "objectKey": "products/41/5deff84a-557e-4e9f-b95a-3b44340ba476.png",
+      "sha256": "18dfa0b7eb21be300b9cec3046cb6596f4f9f373e9134f9c56b43cef0ac03cfe",
+      "sizeBytes": 2580
+    },
+    {
+      "imageId": 25,
+      "productId": 42,
+      "objectKey": "products/42/7700029b-05de-420f-8771-0d3c76094c4c.png",
+      "sha256": "63e85444a9a33f1e33e192fea9eca9beb37d616ee6646afd0a6a75132780e6d2",
+      "sizeBytes": 2618
+    },
+    {
+      "imageId": 26,
+      "productId": 43,
+      "objectKey": "products/43/8e32498c-60a8-49b4-8361-947f57b978a6.png",
+      "sha256": "b47508a28aaae2429a5d01e271d9a016033872a94501df7c70dd96b33fb52de0",
+      "sizeBytes": 2580
+    },
+    {
+      "imageId": 27,
+      "productId": 44,
+      "objectKey": "products/44/cf774212-3e71-4eaa-b5bd-b292b26a23ec.png",
+      "sha256": "de0f0f0a157b8931f690d6398cbf64dbee6fff7857bfa14b6d14d7c3c9d46ee6",
+      "sizeBytes": 2578
+    },
+    {
+      "imageId": 28,
+      "productId": 45,
+      "objectKey": "products/45/c68df3eb-14c6-4409-a134-b5e0a1823dc3.png",
+      "sha256": "8b4d8e82b350a1f3f7587009e51ef547ecc9f2cc410e762e63b6b9d3ff65fe83",
+      "sizeBytes": 2601
+    },
+    {
+      "imageId": 29,
+      "productId": 46,
+      "objectKey": "products/46/283ec626-3f1d-445f-aad0-51b22021bf8c.png",
+      "sha256": "b095b0848fad9fabe86456bb3822aeb7b3e2f5711da74a049f25a9f1cbc0c78f",
+      "sizeBytes": 2574
+    },
+    {
+      "imageId": 30,
+      "productId": 47,
+      "objectKey": "products/47/435e6aa9-aaf3-426f-a5c4-6e7b4c9c58bb.png",
+      "sha256": "4f9755b2ac8e122f619d7e74e5e6b4985fd7d0d661d2ecf4723f6d42d6142e93",
+      "sizeBytes": 2439
+    },
+    {
+      "imageId": 31,
+      "productId": 48,
+      "objectKey": "products/48/26c05c1c-a034-467d-9e74-1af651c69a76.png",
+      "sha256": "5394f4df7182a3f281ff47e9a1e0beed3f19eecd846899a47a96f2f683ace6f1",
+      "sizeBytes": 2762
+    },
+    {
+      "imageId": 32,
+      "productId": 49,
+      "objectKey": "products/49/e8858b6a-dbf0-4260-bb6e-cac70745249a.png",
+      "sha256": "171f362344ee0acf906fd1763e8d3ca0ed86a5d72933c042d1951c21fbab924f",
+      "sizeBytes": 2461
+    },
+    {
+      "imageId": 33,
+      "productId": 50,
+      "objectKey": "products/50/256c22ab-136a-45a2-9653-e9b7ae1d7045.png",
+      "sha256": "4d3e87a6ba2fcc0de00b08047d0b6e46de88c41adc2182e59c8e70dcb884f76c",
+      "sizeBytes": 2577
+    },
+    {
+      "imageId": 34,
+      "productId": 51,
+      "objectKey": "products/51/64e8b6ac-9122-4910-93af-3e126d72a354.png",
+      "sha256": "213779400b54beb859bda8420978d34391bc353fb2895569e1de15f58fe46f5d",
+      "sizeBytes": 2445
+    },
+    {
+      "imageId": 35,
+      "productId": 52,
+      "objectKey": "products/52/85d11eda-f548-4c71-a027-68be91f669d8.png",
+      "sha256": "91ea26c5d3169560ab164f3ba24bd8af9a7da7b33eeb6f0ee5e784225c8fb595",
+      "sizeBytes": 2765
+    },
+    {
+      "imageId": 36,
+      "productId": 53,
+      "objectKey": "products/53/db0d27cd-646a-462b-bead-977457a297fd.png",
+      "sha256": "52afc96f26df7f8a68b810089d4b49397cc2b955fe33641fdcfac7606bd78bf1",
+      "sizeBytes": 2514
+    },
+    {
+      "imageId": 37,
+      "productId": 54,
+      "objectKey": "products/54/53788bcb-7aff-475a-b38f-5d353577883f.png",
+      "sha256": "462f5b387676300f919201c70569abc7d394124d59e499106799865c09d30ec0",
+      "sizeBytes": 2515
+    },
+    {
+      "imageId": 38,
+      "productId": 55,
+      "objectKey": "products/55/9fd40005-a2aa-40fc-9fbc-eb3cc47bbffe.png",
+      "sha256": "2ddd0211618a5d7365f5baf5feb4d32c6bdda96249f3335e65856fc81f19ba3d",
+      "sizeBytes": 2528
+    },
+    {
+      "imageId": 39,
+      "productId": 56,
+      "objectKey": "products/56/c073dbee-e125-4e98-8c50-26e98a4b9de0.png",
+      "sha256": "fcb8797f9901fae8cdd3905bc296ab64463816046818979a7b86a4435e65d132",
+      "sizeBytes": 2513
+    },
+    {
+      "imageId": 40,
+      "productId": 57,
+      "objectKey": "products/57/998a1ba1-a053-4f1b-ad04-a56370e91759.png",
+      "sha256": "46d8c5b9fc25828972046df273d5882794b2c35c32c4524ffb186138df075226",
+      "sizeBytes": 2513
+    }
+  ],
+  "data": {
+    "settings": [],
+    "categories": [
+      {
+        "id": 1,
+        "name": "Solar Panels",
+        "slug": "solar-panels",
+        "description": "Monocrystalline, bifacial, and rooftop solar photovoltaic modules.",
+        "sortOrder": 1,
+        "active": 1
+      },
+      {
+        "id": 2,
+        "name": "Inverters",
+        "slug": "inverters",
+        "description": "On-grid, hybrid, and off-grid solar inverters for residential and commercial systems.",
+        "sortOrder": 2,
+        "active": 1
+      },
+      {
+        "id": 3,
+        "name": "Batteries",
+        "slug": "batteries",
+        "description": "Lithium-ion and deep-cycle solar energy storage systems.",
+        "sortOrder": 3,
+        "active": 1
+      },
+      {
+        "id": 4,
+        "name": "Accessories",
+        "slug": "accessories",
+        "description": "Mounting structures, DC/AC cabling, charge controllers, and protection gear.",
+        "sortOrder": 4,
+        "active": 1
+      }
+    ],
+    "brands": [
+      {
+        "id": 1,
+        "name": "Vikram Solar Demo",
+        "slug": "vikram-solar-demo",
+        "active": 1
+      },
+      {
+        "id": 2,
+        "name": "Waaree Energies Demo",
+        "slug": "waaree-energies-demo",
+        "active": 1
+      },
+      {
+        "id": 3,
+        "name": "Luminous Power Demo",
+        "slug": "luminous-power-demo",
+        "active": 1
+      },
+      {
+        "id": 4,
+        "name": "Microtek Solar Demo",
+        "slug": "microtek-solar-demo",
+        "active": 1
+      },
+      {
+        "id": 5,
+        "name": "Exide Solar Demo",
+        "slug": "exide-solar-demo",
+        "active": 1
+      },
+      {
+        "id": 6,
+        "name": "Amaron Solar Demo",
+        "slug": "amaron-solar-demo",
+        "active": 1
+      },
+      {
+        "id": 7,
+        "name": "Havells Solar Demo",
+        "slug": "havells-solar-demo",
+        "active": 1
+      },
+      {
+        "id": 8,
+        "name": "Delta Energy Demo",
+        "slug": "delta-energy-demo",
+        "active": 1
+      }
+    ],
+    "users": [
+      {
+        "id": 116,
+        "email": "demo-seller-solaris@aminoweb.local",
+        "fullName": "Solaris Demo Operator",
+        "role": "seller",
+        "status": "active"
+      },
+      {
+        "id": 117,
+        "email": "demo-seller-helios@aminoweb.local",
+        "fullName": "Helios Demo Operator",
+        "role": "seller",
+        "status": "active"
+      },
+      {
+        "id": 118,
+        "email": "demo-seller-kiran@aminoweb.local",
+        "fullName": "Kiran Demo Operator",
+        "role": "seller",
+        "status": "active"
+      }
+    ],
+    "sellerProfiles": [
+      {
+        "id": 60,
+        "userId": 116,
+        "storeName": "Solaris Renewables Demo",
+        "storeSlug": "solaris-renewables-demo",
+        "businessName": "Solaris Renewables Demo Pvt Ltd",
+        "businessType": "private_limited",
+        "stateCode": "MH",
+        "serviceRegion": "Maharashtra & West India",
+        "kycStatus": "approved",
+        "kycSubmissionVersion": 0
+      },
+      {
+        "id": 61,
+        "userId": 117,
+        "storeName": "Helios Storage Systems Demo",
+        "storeSlug": "helios-storage-demo",
+        "businessName": "Helios Storage Systems Demo LLP",
+        "businessType": "llp",
+        "stateCode": "GJ",
+        "serviceRegion": "Gujarat & Pan-India",
+        "kycStatus": "approved",
+        "kycSubmissionVersion": 0
+      },
+      {
+        "id": 62,
+        "userId": 118,
+        "storeName": "Kiran Microgrid Demo",
+        "storeSlug": "kiran-microgrid-demo",
+        "businessName": "Kiran Microgrid Demo Enterprises",
+        "businessType": "proprietorship",
+        "stateCode": "KA",
+        "serviceRegion": "Karnataka & South India",
+        "kycStatus": "approved",
+        "kycSubmissionVersion": 0
+      }
+    ],
+    "sellerCategories": [
+      {
+        "sellerId": 60,
+        "categoryId": 1,
+        "status": "approved"
+      },
+      {
+        "sellerId": 60,
+        "categoryId": 2,
+        "status": "approved"
+      },
+      {
+        "sellerId": 60,
+        "categoryId": 4,
+        "status": "approved"
+      },
+      {
+        "sellerId": 61,
+        "categoryId": 1,
+        "status": "approved"
+      },
+      {
+        "sellerId": 61,
+        "categoryId": 2,
+        "status": "approved"
+      },
+      {
+        "sellerId": 61,
+        "categoryId": 3,
+        "status": "approved"
+      },
+      {
+        "sellerId": 62,
+        "categoryId": 1,
+        "status": "approved"
+      },
+      {
+        "sellerId": 62,
+        "categoryId": 3,
+        "status": "approved"
+      },
+      {
+        "sellerId": 62,
+        "categoryId": 4,
+        "status": "approved"
+      }
+    ],
+    "subsidySchemes": [],
+    "subsidyStates": [],
+    "products": [
+      {
+        "id": 28,
+        "sellerId": 60,
+        "categoryId": 1,
+        "brandId": 1,
+        "title": "[Demo] Vikram 550W Mono PERC Half-Cut Solar Panel",
+        "slug": "demo-vikram-550w-mono-perc-panel",
+        "sku": "DEMO-SP-001",
+        "shortSummary": "High-efficiency 144-cell monocrystalline PERC module for residential & C&I rooftops.",
+        "description": "Synthetic demo listing: 550Wp monocrystalline PERC half-cut PV module with anti-reflective tempered glass and anodized aluminium frame.",
+        "pricePaise": 1480000,
+        "stockOnHand": 42,
+        "reservedQty": 0,
+        "warrantyMonths": 300,
+        "capacityValue": "550.00",
+        "capacityUnit": "W",
+        "status": "approved",
+        "publishedAt": "2026-12-09T10:43:01.980Z"
+      },
+      {
+        "id": 29,
+        "sellerId": 61,
+        "categoryId": 1,
+        "brandId": 2,
+        "title": "[Demo] Waaree 540W Bifacial N-Type TOPCon Panel",
+        "slug": "demo-waaree-540w-bifacial-topcon-panel",
+        "sku": "DEMO-SP-002",
+        "shortSummary": "Dual-glass N-Type TOPCon bifacial solar module for elevated rooftop and ground mounts.",
+        "description": "Synthetic demo listing: Bifacial N-Type TOPCon module delivering rear-side albedo gain and low annual degradation.",
+        "pricePaise": 1620000,
+        "stockOnHand": 30,
+        "reservedQty": 0,
+        "warrantyMonths": 300,
+        "capacityValue": "540.00",
+        "capacityUnit": "W",
+        "status": "approved",
+        "publishedAt": "2026-12-09T10:43:02.032Z"
+      },
+      {
+        "id": 30,
+        "sellerId": 62,
+        "categoryId": 1,
+        "brandId": 3,
+        "title": "[Demo] Luminous 450W Mono PERC Solar Module",
+        "slug": "demo-luminous-450w-mono-perc-panel",
+        "sku": "DEMO-SP-003",
+        "shortSummary": "Balanced 450W monocrystalline module suited for 3kW to 5kW home rooftop arrays.",
+        "description": "Synthetic demo listing: 450Wp Mono PERC module engineered for high-temperature Indian rooftop conditions.",
+        "pricePaise": 1210000,
+        "stockOnHand": 36,
+        "reservedQty": 0,
+        "warrantyMonths": 300,
+        "capacityValue": "450.00",
+        "capacityUnit": "W",
+        "status": "approved",
+        "publishedAt": "2026-12-09T10:43:02.047Z"
+      },
+      {
+        "id": 31,
+        "sellerId": 60,
+        "categoryId": 1,
+        "brandId": 1,
+        "title": "[Demo] Vikram 600W Pro Bifacial Dual-Glass Panel",
+        "slug": "demo-vikram-600w-pro-bifacial-panel",
+        "sku": "DEMO-SP-004",
+        "shortSummary": "Commercial-grade 600W bifacial module for large rooftops and solar carports.",
+        "description": "Synthetic demo listing: 600Wp dual-glass bifacial module with M10 wafers and multi-busbar architecture.",
+        "pricePaise": 1890000,
+        "stockOnHand": 22,
+        "reservedQty": 0,
+        "warrantyMonths": 300,
+        "capacityValue": "600.00",
+        "capacityUnit": "W",
+        "status": "approved",
+        "publishedAt": "2026-12-09T10:43:02.057Z"
+      },
+      {
+        "id": 32,
+        "sellerId": 62,
+        "categoryId": 1,
+        "brandId": 2,
+        "title": "[Demo] Waaree 335W Polycrystalline 24V Solar Panel",
+        "slug": "demo-waaree-335w-polycrystalline-panel",
+        "sku": "DEMO-SP-005",
+        "shortSummary": "Cost-effective 24V polycrystalline module for off-grid inverter & pump installations.",
+        "description": "Synthetic demo listing: 72-cell polycrystalline PV panel with PID-resistant encapsulation.",
+        "pricePaise": 890000,
+        "stockOnHand": 50,
+        "reservedQty": 0,
+        "warrantyMonths": 300,
+        "capacityValue": "335.00",
+        "capacityUnit": "W",
+        "status": "approved",
+        "publishedAt": "2026-12-09T10:43:02.065Z"
+      },
+      {
+        "id": 33,
+        "sellerId": 60,
+        "categoryId": 1,
+        "brandId": 4,
+        "title": "[Demo] Microtek 200W 12V Off-Grid Mono Solar Panel",
+        "slug": "demo-microtek-200w-12v-offgrid-panel",
+        "sku": "DEMO-SP-006",
+        "shortSummary": "Compact 12V monocrystalline panel for cabin, telecom, and battery charging.",
+        "description": "Synthetic demo listing: 200W 12V nominal PV panel for standalone solar battery systems.",
+        "pricePaise": 590000,
+        "stockOnHand": 40,
+        "reservedQty": 0,
+        "warrantyMonths": 180,
+        "capacityValue": "200.00",
+        "capacityUnit": "W",
+        "status": "approved",
+        "publishedAt": "2026-12-09T10:43:02.078Z"
+      },
+      {
+        "id": 34,
+        "sellerId": 61,
+        "categoryId": 1,
+        "brandId": 7,
+        "title": "[Demo] Havells 500W Half-Cut Mono PERC Solar Panel",
+        "slug": "demo-havells-500w-halfcut-mono-panel",
+        "sku": "DEMO-SP-007",
+        "shortSummary": "Shade-tolerant half-cut 500W PV module for urban residential rooftops.",
+        "description": "Synthetic demo listing: 500W half-cut cell module minimizing hot-spot losses under partial shading.",
+        "pricePaise": 1390000,
+        "stockOnHand": 28,
+        "reservedQty": 0,
+        "warrantyMonths": 300,
+        "capacityValue": "500.00",
+        "capacityUnit": "W",
+        "status": "approved",
+        "publishedAt": "2026-12-09T10:43:02.085Z"
+      },
+      {
+        "id": 35,
+        "sellerId": 62,
+        "categoryId": 1,
+        "brandId": 3,
+        "title": "[Demo] Luminous 165W 12V Poly Solar Panel",
+        "slug": "demo-luminous-165w-12v-solar-panel",
+        "sku": "DEMO-SP-008",
+        "shortSummary": "Reliable 165W 12V solar panel for single-battery home UPS charging.",
+        "description": "Synthetic demo listing: 36-cell polycrystalline panel tailored for 12V solar charge controllers.",
+        "pricePaise": 460000,
+        "stockOnHand": 55,
+        "reservedQty": 0,
+        "warrantyMonths": 180,
+        "capacityValue": "165.00",
+        "capacityUnit": "W",
+        "status": "approved",
+        "publishedAt": "2026-12-09T10:43:02.093Z"
+      },
+      {
+        "id": 36,
+        "sellerId": 60,
+        "categoryId": 1,
+        "brandId": 2,
+        "title": "[Demo] Waaree 100W Semi-Flexible Caravan Solar Panel",
+        "slug": "demo-waaree-100w-portable-flex-panel",
+        "sku": "DEMO-SP-009",
+        "shortSummary": "Lightweight ETFE semi-flexible 100W solar panel for RVs, boats, and mobile setups.",
+        "description": "Synthetic demo listing: Thin-profile 100W monocrystalline panel with ETFE surface coating.",
+        "pricePaise": 420000,
+        "stockOnHand": 25,
+        "reservedQty": 0,
+        "warrantyMonths": 120,
+        "capacityValue": "100.00",
+        "capacityUnit": "W",
+        "status": "approved",
+        "publishedAt": "2026-12-09T10:43:02.101Z"
+      },
+      {
+        "id": 37,
+        "sellerId": 61,
+        "categoryId": 1,
+        "brandId": 1,
+        "title": "[Demo] Vikram 580W N-Type TOPCon High-Yield Panel",
+        "slug": "demo-vikram-580w-n-type-topcon-panel",
+        "sku": "DEMO-SP-010",
+        "shortSummary": "High-yield 580W N-Type TOPCon solar panel with ultra-low LID degradation.",
+        "description": "Synthetic demo listing: Next-generation N-Type TOPCon module engineered for maximum kWh/m2 roof density.",
+        "pricePaise": 1750000,
+        "stockOnHand": 18,
+        "reservedQty": 0,
+        "warrantyMonths": 300,
+        "capacityValue": "580.00",
+        "capacityUnit": "W",
+        "status": "approved",
+        "publishedAt": "2026-12-09T10:43:02.109Z"
+      },
+      {
+        "id": 38,
+        "sellerId": 60,
+        "categoryId": 2,
+        "brandId": 3,
+        "title": "[Demo] Luminous 3kW Single-Phase On-Grid Solar Inverter",
+        "slug": "demo-luminous-3kw-ongrid-solar-inverter",
+        "sku": "DEMO-INV-001",
+        "shortSummary": "Compact 3kW grid-tie string inverter with dual MPPT and Wi-Fi telemetry.",
+        "description": "Synthetic demo listing: Single-phase 3kW on-grid inverter compliant with net-metering standards.",
+        "pricePaise": 2850000,
+        "stockOnHand": 20,
+        "reservedQty": 0,
+        "warrantyMonths": 60,
+        "capacityValue": "3.00",
+        "capacityUnit": "kW",
+        "status": "approved",
+        "publishedAt": "2026-12-09T10:43:02.116Z"
+      },
+      {
+        "id": 39,
+        "sellerId": 61,
+        "categoryId": 2,
+        "brandId": 8,
+        "title": "[Demo] Delta 5kW Dual-MPPT On-Grid String Inverter",
+        "slug": "demo-delta-5kw-dual-mppt-ongrid-inverter",
+        "sku": "DEMO-INV-002",
+        "shortSummary": "5kW dual-MPPT transformerless inverter for east-west residential rooftop arrays.",
+        "description": "Synthetic demo listing: High-efficiency 5kW grid-tied inverter with DC surge protection and natural convection cooling.",
+        "pricePaise": 4650000,
+        "stockOnHand": 16,
+        "reservedQty": 0,
+        "warrantyMonths": 60,
+        "capacityValue": "5.00",
+        "capacityUnit": "kW",
+        "status": "approved",
+        "publishedAt": "2026-12-09T10:43:02.145Z"
+      },
+      {
+        "id": 40,
+        "sellerId": 60,
+        "categoryId": 2,
+        "brandId": 7,
+        "title": "[Demo] Havells 10kW Three-Phase On-Grid Solar Inverter",
+        "slug": "demo-havells-10kw-3phase-ongrid-inverter",
+        "sku": "DEMO-INV-003",
+        "shortSummary": "Three-phase 10kW commercial & villa string inverter with zero-export readiness.",
+        "description": "Synthetic demo listing: 10kW 3-phase grid-tie inverter supporting smart meter zero-export control.",
+        "pricePaise": 7850000,
+        "stockOnHand": 10,
+        "reservedQty": 0,
+        "warrantyMonths": 60,
+        "capacityValue": "10.00",
+        "capacityUnit": "kW",
+        "status": "approved",
+        "publishedAt": "2026-12-09T10:43:02.155Z"
+      },
+      {
+        "id": 41,
+        "sellerId": 61,
+        "categoryId": 2,
+        "brandId": 3,
+        "title": "[Demo] Luminous 3.5kW Hybrid MPPT Solar Inverter",
+        "slug": "demo-luminous-3-5kw-hybrid-mppt-inverter",
+        "sku": "DEMO-INV-004",
+        "shortSummary": "3.5kW hybrid inverter supporting grid export, lithium batteries, and backup.",
+        "description": "Synthetic demo listing: Multi-mode 48V hybrid inverter with programmable solar-first priority.",
+        "pricePaise": 3950000,
+        "stockOnHand": 15,
+        "reservedQty": 0,
+        "warrantyMonths": 36,
+        "capacityValue": "3.50",
+        "capacityUnit": "kW",
+        "status": "approved",
+        "publishedAt": "2026-12-09T10:43:02.165Z"
+      },
+      {
+        "id": 42,
+        "sellerId": 60,
+        "categoryId": 2,
+        "brandId": 4,
+        "title": "[Demo] Microtek 2kW 24V Pure Sine Off-Grid Inverter",
+        "slug": "demo-microtek-2kw-offgrid-mppt-inverter",
+        "sku": "DEMO-INV-005",
+        "shortSummary": "Pure sine wave 24V off-grid solar PCU with built-in 60A MPPT charge controller.",
+        "description": "Synthetic demo listing: 2kW off-grid solar power conditioning unit for homes with frequent power cuts.",
+        "pricePaise": 1850000,
+        "stockOnHand": 24,
+        "reservedQty": 0,
+        "warrantyMonths": 24,
+        "capacityValue": "2.00",
+        "capacityUnit": "kW",
+        "status": "approved",
+        "publishedAt": "2026-12-09T10:43:02.177Z"
+      },
+      {
+        "id": 43,
+        "sellerId": 61,
+        "categoryId": 2,
+        "brandId": 8,
+        "title": "[Demo] Delta 5kW Smart Hybrid Storage Inverter",
+        "slug": "demo-delta-5kw-hybrid-storage-inverter",
+        "sku": "DEMO-INV-006",
+        "shortSummary": "IP65 5kW hybrid inverter with BMS CAN/RS485 communication for LFP batteries.",
+        "description": "Synthetic demo listing: Fanless 5kW hybrid storage inverter with dual MPPT and generator input.",
+        "pricePaise": 6200000,
+        "stockOnHand": 12,
+        "reservedQty": 0,
+        "warrantyMonths": 60,
+        "capacityValue": "5.00",
+        "capacityUnit": "kW",
+        "status": "approved",
+        "publishedAt": "2026-12-09T10:43:02.185Z"
+      },
+      {
+        "id": 44,
+        "sellerId": 60,
+        "categoryId": 2,
+        "brandId": 4,
+        "title": "[Demo] Microtek 1.5kW 12V Home Solar PCU",
+        "slug": "demo-microtek-1-5kw-pwm-home-pcu",
+        "sku": "DEMO-INV-007",
+        "shortSummary": "Entry-level 12V single-battery solar inverter for essential home loads.",
+        "description": "Synthetic demo listing: 1.5kW solar PCU with intelligent solar priority for single-battery homes.",
+        "pricePaise": 1120000,
+        "stockOnHand": 30,
+        "reservedQty": 0,
+        "warrantyMonths": 24,
+        "capacityValue": "1.50",
+        "capacityUnit": "kW",
+        "status": "approved",
+        "publishedAt": "2026-12-09T10:43:02.193Z"
+      },
+      {
+        "id": 45,
+        "sellerId": 61,
+        "categoryId": 2,
+        "brandId": 7,
+        "title": "[Demo] Havells 8kW Three-Phase Hybrid Inverter",
+        "slug": "demo-havells-8kw-hybrid-3phase-inverter",
+        "sku": "DEMO-INV-008",
+        "shortSummary": "High-capacity 8kW three-phase hybrid inverter for villas and small offices.",
+        "description": "Synthetic demo listing: 8kW 3-phase hybrid inverter supporting unbalanced phase output and LFP storage.",
+        "pricePaise": 9400000,
+        "stockOnHand": 8,
+        "reservedQty": 0,
+        "warrantyMonths": 60,
+        "capacityValue": "8.00",
+        "capacityUnit": "kW",
+        "status": "approved",
+        "publishedAt": "2026-12-09T10:43:02.200Z"
+      },
+      {
+        "id": 46,
+        "sellerId": 61,
+        "categoryId": 3,
+        "brandId": 5,
+        "title": "[Demo] Exide 5.12kWh 48V LiFePO4 Wall-Mount Battery",
+        "slug": "demo-exide-5-12kwh-lfp-wall-battery",
+        "sku": "DEMO-BAT-001",
+        "shortSummary": "6000-cycle LFP smart wall battery with integrated BMS and CAN/RS485 comms.",
+        "description": "Synthetic demo listing: 51.2V 100Ah lithium iron phosphate wall-mounted energy storage unit.",
+        "pricePaise": 9800000,
+        "stockOnHand": 14,
+        "reservedQty": 0,
+        "warrantyMonths": 120,
+        "capacityValue": "5.12",
+        "capacityUnit": "kWh",
+        "status": "approved",
+        "publishedAt": "2026-12-09T10:43:02.206Z"
+      },
+      {
+        "id": 47,
+        "sellerId": 61,
+        "categoryId": 3,
+        "brandId": 6,
+        "title": "[Demo] Amaron 10.24kWh LiFePO4 Energy Storage Pack",
+        "slug": "demo-amaron-10-24kwh-lfp-rack-battery",
+        "sku": "DEMO-BAT-002",
+        "shortSummary": "High-capacity 10.24kWh LFP battery bank for whole-home hybrid solar backup.",
+        "description": "Synthetic demo listing: Modular 51.2V 200Ah LiFePO4 storage system with parallel expansion up to 6 units.",
+        "pricePaise": 18500000,
+        "stockOnHand": 7,
+        "reservedQty": 0,
+        "warrantyMonths": 120,
+        "capacityValue": "10.24",
+        "capacityUnit": "kWh",
+        "status": "approved",
+        "publishedAt": "2026-12-09T10:43:02.234Z"
+      },
+      {
+        "id": 48,
+        "sellerId": 62,
+        "categoryId": 3,
+        "brandId": 3,
+        "title": "[Demo] Luminous 150Ah C10 Tall Tubular Solar Battery",
+        "slug": "demo-luminous-150ah-c10-solar-tubular",
+        "sku": "DEMO-BAT-003",
+        "shortSummary": "Deep-cycle C10-rated 12V tall tubular lead-acid battery for solar PCUs.",
+        "description": "Synthetic demo listing: 12V 150Ah C10 solar tubular battery engineered for daily deep discharge.",
+        "pricePaise": 1580000,
+        "stockOnHand": 32,
+        "reservedQty": 0,
+        "warrantyMonths": 60,
+        "capacityValue": "150.00",
+        "capacityUnit": "Ah",
+        "status": "approved",
+        "publishedAt": "2026-12-09T10:43:02.247Z"
+      },
+      {
+        "id": 49,
+        "sellerId": 61,
+        "categoryId": 3,
+        "brandId": 5,
+        "title": "[Demo] Exide 200Ah C10 Heavy-Duty Solar Battery",
+        "slug": "demo-exide-200ah-c10-solar-tubular",
+        "sku": "DEMO-BAT-004",
+        "shortSummary": "High-reserve 200Ah C10 tubular solar battery for extended overnight backup.",
+        "description": "Synthetic demo listing: 12V 200Ah C10 solar battery with fast recharge acceptance.",
+        "pricePaise": 2050000,
+        "stockOnHand": 25,
+        "reservedQty": 0,
+        "warrantyMonths": 60,
+        "capacityValue": "200.00",
+        "capacityUnit": "Ah",
+        "status": "approved",
+        "publishedAt": "2026-12-09T10:43:02.263Z"
+      },
+      {
+        "id": 50,
+        "sellerId": 62,
+        "categoryId": 3,
+        "brandId": 6,
+        "title": "[Demo] Amaron 120Ah Sealed AGM VRLA Solar Battery",
+        "slug": "demo-amaron-120ah-agm-vrla-battery",
+        "sku": "DEMO-BAT-005",
+        "shortSummary": "Zero-maintenance sealed AGM VRLA battery for indoor cabinets and telecom.",
+        "description": "Synthetic demo listing: Spill-proof 12V 120Ah AGM battery requiring no water topping.",
+        "pricePaise": 1390000,
+        "stockOnHand": 20,
+        "reservedQty": 0,
+        "warrantyMonths": 36,
+        "capacityValue": "120.00",
+        "capacityUnit": "Ah",
+        "status": "approved",
+        "publishedAt": "2026-12-09T10:43:02.273Z"
+      },
+      {
+        "id": 51,
+        "sellerId": 61,
+        "categoryId": 3,
+        "brandId": 5,
+        "title": "[Demo] Exide 2.56kWh 24V LiFePO4 Compact Battery",
+        "slug": "demo-exide-2-56kwh-24v-lfp-battery",
+        "sku": "DEMO-BAT-006",
+        "shortSummary": "Drop-in 25.6V 100Ah LFP battery upgrade for 2kW–3kW 24V off-grid inverters.",
+        "description": "Synthetic demo listing: Compact 24V LiFePO4 battery with internal BMS and LED SoC indicator.",
+        "pricePaise": 5200000,
+        "stockOnHand": 18,
+        "reservedQty": 0,
+        "warrantyMonths": 84,
+        "capacityValue": "2.56",
+        "capacityUnit": "kWh",
+        "status": "approved",
+        "publishedAt": "2026-12-09T10:43:02.280Z"
+      },
+      {
+        "id": 52,
+        "sellerId": 62,
+        "categoryId": 3,
+        "brandId": 6,
+        "title": "[Demo] Amaron 15kWh Stackable Commercial LFP Battery",
+        "slug": "demo-amaron-15kwh-stackable-hv-battery",
+        "sku": "DEMO-BAT-007",
+        "shortSummary": "Three-module 15kWh stackable LFP battery tower for villas and microgrids.",
+        "description": "Synthetic demo listing: 15kWh modular lithium storage tower with IP54 indoor/outdoor cabinet.",
+        "pricePaise": 26500000,
+        "stockOnHand": 5,
+        "reservedQty": 0,
+        "warrantyMonths": 120,
+        "capacityValue": "15.00",
+        "capacityUnit": "kWh",
+        "status": "approved",
+        "publishedAt": "2026-12-09T10:43:02.286Z"
+      },
+      {
+        "id": 53,
+        "sellerId": 60,
+        "categoryId": 4,
+        "brandId": 7,
+        "title": "[Demo] Havells DCDB 4-in-1 1000V Surge Protection Box",
+        "slug": "demo-havells-dcdb-4in1-1000v-box",
+        "sku": "DEMO-ACC-001",
+        "shortSummary": "IP65 pre-wired DC distribution box with 1000V Type II SPD and DC fuses.",
+        "description": "Synthetic demo listing: Pre-assembled 4-string DC combiner box with MC4 glands and polycarbonate IP65 enclosure.",
+        "pricePaise": 485000,
+        "stockOnHand": 45,
+        "reservedQty": 0,
+        "warrantyMonths": 24,
+        "capacityValue": "1000.00",
+        "capacityUnit": "V",
+        "status": "approved",
+        "publishedAt": "2026-12-09T10:43:02.293Z"
+      },
+      {
+        "id": 54,
+        "sellerId": 62,
+        "categoryId": 4,
+        "brandId": 7,
+        "title": "[Demo] Havells ACDB Three-Phase MCB + SPD Box",
+        "slug": "demo-havells-acdb-3phase-spd-box",
+        "sku": "DEMO-ACC-002",
+        "shortSummary": "Pre-wired 3-phase AC distribution box with 63A 4-pole MCB and AC SPD.",
+        "description": "Synthetic demo listing: ACDB protection box for 5kW–15kW three-phase solar inverter installations.",
+        "pricePaise": 540000,
+        "stockOnHand": 38,
+        "reservedQty": 0,
+        "warrantyMonths": 24,
+        "capacityValue": "63.00",
+        "capacityUnit": "A",
+        "status": "approved",
+        "publishedAt": "2026-12-09T10:43:02.325Z"
+      },
+      {
+        "id": 55,
+        "sellerId": 60,
+        "categoryId": 4,
+        "brandId": 4,
+        "title": "[Demo] Microtek MC4 IP68 Solar Connector Kit (10 Pairs)",
+        "slug": "demo-microtek-mc4-ip68-connector-kit",
+        "sku": "DEMO-ACC-003",
+        "shortSummary": "TUV-grade 1500V DC IP68 MC4 male/female connector pack with spanner.",
+        "description": "Synthetic demo listing: Pack of 10 pairs of 4mm2–6mm2 compatible MC4 solar cable connectors.",
+        "pricePaise": 95000,
+        "stockOnHand": 120,
+        "reservedQty": 0,
+        "warrantyMonths": 12,
+        "capacityValue": "30.00",
+        "capacityUnit": "A",
+        "status": "approved",
+        "publishedAt": "2026-12-09T10:43:02.345Z"
+      },
+      {
+        "id": 56,
+        "sellerId": 62,
+        "categoryId": 4,
+        "brandId": 1,
+        "title": "[Demo] Vikram Anodized Aluminium Solar Mounting Rail Kit",
+        "slug": "demo-vikram-alu-roof-mounting-rail-kit",
+        "sku": "DEMO-ACC-004",
+        "shortSummary": "Corrosion-resistant 6005-T5 aluminium rail set for 4 rooftop solar panels.",
+        "description": "Synthetic demo listing: Complete anodized mounting rail, mid/end clamps, and SS304 fasteners for 4 PV modules.",
+        "pricePaise": 720000,
+        "stockOnHand": 35,
+        "reservedQty": 0,
+        "warrantyMonths": 120,
+        "capacityValue": null,
+        "capacityUnit": null,
+        "status": "approved",
+        "publishedAt": "2026-12-09T10:43:02.360Z"
+      },
+      {
+        "id": 57,
+        "sellerId": 60,
+        "categoryId": 4,
+        "brandId": 8,
+        "title": "[Demo] Delta Wi-Fi Solar Inverter Telemetry Data Logger",
+        "slug": "demo-delta-wifi-solar-telemetry-logger",
+        "sku": "DEMO-ACC-005",
+        "shortSummary": "Plug-and-play RS485/USB Wi-Fi stick for real-time solar generation tracking.",
+        "description": "Synthetic demo listing: IP65 Wi-Fi monitoring stick compatible with Delta and standard Modbus inverters.",
+        "pricePaise": 310000,
+        "stockOnHand": 40,
+        "reservedQty": 0,
+        "warrantyMonths": 24,
+        "capacityValue": null,
+        "capacityUnit": null,
+        "status": "approved",
+        "publishedAt": "2026-12-09T10:43:02.376Z"
+      }
+    ],
+    "productSpecifications": [
+      {
+        "productId": 28,
+        "specKey": "Cell Technology",
+        "specValue": "Mono PERC Half-Cut (144 cells)",
+        "unit": null,
+        "sortOrder": 0
+      },
+      {
+        "productId": 28,
+        "specKey": "Module Efficiency",
+        "specValue": "21.3%",
+        "unit": null,
+        "sortOrder": 1
+      },
+      {
+        "productId": 28,
+        "specKey": "Open Circuit Voltage (Voc)",
+        "specValue": "49.8 V",
+        "unit": null,
+        "sortOrder": 2
+      },
+      {
+        "productId": 28,
+        "specKey": "IP Rating",
+        "specValue": "IP68 Junction Box",
+        "unit": null,
+        "sortOrder": 3
+      },
+      {
+        "productId": 29,
+        "specKey": "Cell Technology",
+        "specValue": "N-Type TOPCon Bifacial",
+        "unit": null,
+        "sortOrder": 0
+      },
+      {
+        "productId": 29,
+        "specKey": "Front Efficiency",
+        "specValue": "21.8%",
+        "unit": null,
+        "sortOrder": 1
+      },
+      {
+        "productId": 29,
+        "specKey": "Bifaciality Factor",
+        "specValue": "80%",
+        "unit": null,
+        "sortOrder": 2
+      },
+      {
+        "productId": 29,
+        "specKey": "Frame Material",
+        "specValue": "Anodized Aluminium Alloy",
+        "unit": null,
+        "sortOrder": 3
+      },
+      {
+        "productId": 30,
+        "specKey": "Cell Technology",
+        "specValue": "Mono PERC",
+        "unit": null,
+        "sortOrder": 0
+      },
+      {
+        "productId": 30,
+        "specKey": "Module Efficiency",
+        "specValue": "20.7%",
+        "unit": null,
+        "sortOrder": 1
+      },
+      {
+        "productId": 30,
+        "specKey": "Max System Voltage",
+        "specValue": "1500 V DC",
+        "unit": null,
+        "sortOrder": 2
+      },
+      {
+        "productId": 30,
+        "specKey": "Snow / Wind Load",
+        "specValue": "5400 Pa / 2400 Pa",
+        "unit": null,
+        "sortOrder": 3
+      },
+      {
+        "productId": 31,
+        "specKey": "Cell Technology",
+        "specValue": "M10 Multi-Busbar Bifacial",
+        "unit": null,
+        "sortOrder": 0
+      },
+      {
+        "productId": 31,
+        "specKey": "Module Efficiency",
+        "specValue": "22.1%",
+        "unit": null,
+        "sortOrder": 1
+      },
+      {
+        "productId": 31,
+        "specKey": "Temp Coefficient (Pmax)",
+        "specValue": "-0.31%/C",
+        "unit": null,
+        "sortOrder": 2
+      },
+      {
+        "productId": 31,
+        "specKey": "Glass",
+        "specValue": "2.0mm Dual Tempered",
+        "unit": null,
+        "sortOrder": 3
+      },
+      {
+        "productId": 32,
+        "specKey": "Cell Technology",
+        "specValue": "Polycrystalline 72-Cell",
+        "unit": null,
+        "sortOrder": 0
+      },
+      {
+        "productId": 32,
+        "specKey": "Nominal Voltage",
+        "specValue": "24 V",
+        "unit": null,
+        "sortOrder": 1
+      },
+      {
+        "productId": 32,
+        "specKey": "Module Efficiency",
+        "specValue": "17.4%",
+        "unit": null,
+        "sortOrder": 2
+      },
+      {
+        "productId": 32,
+        "specKey": "Connector",
+        "specValue": "MC4 Compatible",
+        "unit": null,
+        "sortOrder": 3
+      },
+      {
+        "productId": 33,
+        "specKey": "Nominal Voltage",
+        "specValue": "12 V",
+        "unit": null,
+        "sortOrder": 0
+      },
+      {
+        "productId": 33,
+        "specKey": "Cell Type",
+        "specValue": "Monocrystalline",
+        "unit": null,
+        "sortOrder": 1
+      },
+      {
+        "productId": 33,
+        "specKey": "Vmp",
+        "specValue": "18.6 V",
+        "unit": null,
+        "sortOrder": 2
+      },
+      {
+        "productId": 33,
+        "specKey": "Weight",
+        "specValue": "11.8 kg",
+        "unit": null,
+        "sortOrder": 3
+      },
+      {
+        "productId": 34,
+        "specKey": "Cell Technology",
+        "specValue": "Half-Cut Mono PERC",
+        "unit": null,
+        "sortOrder": 0
+      },
+      {
+        "productId": 34,
+        "specKey": "Efficiency",
+        "specValue": "21.0%",
+        "unit": null,
+        "sortOrder": 1
+      },
+      {
+        "productId": 34,
+        "specKey": "Max Fuse Rating",
+        "specValue": "20 A",
+        "unit": null,
+        "sortOrder": 2
+      },
+      {
+        "productId": 34,
+        "specKey": "Warranty",
+        "specValue": "25 Years Linear Output",
+        "unit": null,
+        "sortOrder": 3
+      },
+      {
+        "productId": 35,
+        "specKey": "Nominal Voltage",
+        "specValue": "12 V",
+        "unit": null,
+        "sortOrder": 0
+      },
+      {
+        "productId": 35,
+        "specKey": "Cell Count",
+        "specValue": "36 Cells",
+        "unit": null,
+        "sortOrder": 1
+      },
+      {
+        "productId": 35,
+        "specKey": "Imp",
+        "specValue": "8.95 A",
+        "unit": null,
+        "sortOrder": 2
+      },
+      {
+        "productId": 35,
+        "specKey": "Frame",
+        "specValue": "Silver Anodized Aluminium",
+        "unit": null,
+        "sortOrder": 3
+      },
+      {
+        "productId": 36,
+        "specKey": "Surface Coating",
+        "specValue": "ETFE Weatherproof",
+        "unit": null,
+        "sortOrder": 0
+      },
+      {
+        "productId": 36,
+        "specKey": "Weight",
+        "specValue": "2.4 kg",
+        "unit": null,
+        "sortOrder": 1
+      },
+      {
+        "productId": 36,
+        "specKey": "Bend Radius",
+        "specValue": "Up to 25 degrees",
+        "unit": null,
+        "sortOrder": 2
+      },
+      {
+        "productId": 36,
+        "specKey": "Nominal Voltage",
+        "specValue": "12 V",
+        "unit": null,
+        "sortOrder": 3
+      },
+      {
+        "productId": 37,
+        "specKey": "Cell Technology",
+        "specValue": "N-Type TOPCon",
+        "unit": null,
+        "sortOrder": 0
+      },
+      {
+        "productId": 37,
+        "specKey": "Efficiency",
+        "specValue": "22.4%",
+        "unit": null,
+        "sortOrder": 1
+      },
+      {
+        "productId": 37,
+        "specKey": "First Year Degradation",
+        "specValue": "< 1.0%",
+        "unit": null,
+        "sortOrder": 2
+      },
+      {
+        "productId": 37,
+        "specKey": "Junction Box",
+        "specValue": "IP68 Split 3-Diode",
+        "unit": null,
+        "sortOrder": 3
+      },
+      {
+        "productId": 38,
+        "specKey": "Phase",
+        "specValue": "Single Phase (230V)",
+        "unit": null,
+        "sortOrder": 0
+      },
+      {
+        "productId": 38,
+        "specKey": "MPPT Trackers",
+        "specValue": "1 MPPT / 1 String",
+        "unit": null,
+        "sortOrder": 1
+      },
+      {
+        "productId": 38,
+        "specKey": "Max Efficiency",
+        "specValue": "97.6%",
+        "unit": null,
+        "sortOrder": 2
+      },
+      {
+        "productId": 38,
+        "specKey": "Ingress Protection",
+        "specValue": "IP65 Outdoor Rated",
+        "unit": null,
+        "sortOrder": 3
+      },
+      {
+        "productId": 39,
+        "specKey": "Phase",
+        "specValue": "Single Phase",
+        "unit": null,
+        "sortOrder": 0
+      },
+      {
+        "productId": 39,
+        "specKey": "MPPT Trackers",
+        "specValue": "2 Independent MPPTs",
+        "unit": null,
+        "sortOrder": 1
+      },
+      {
+        "productId": 39,
+        "specKey": "Max Efficiency",
+        "specValue": "98.1%",
+        "unit": null,
+        "sortOrder": 2
+      },
+      {
+        "productId": 39,
+        "specKey": "Protection",
+        "specValue": "IP65 + Type II DC SPD",
+        "unit": null,
+        "sortOrder": 3
+      },
+      {
+        "productId": 40,
+        "specKey": "Phase",
+        "specValue": "Three Phase (415V)",
+        "unit": null,
+        "sortOrder": 0
+      },
+      {
+        "productId": 40,
+        "specKey": "MPPT Trackers",
+        "specValue": "2 MPPTs",
+        "unit": null,
+        "sortOrder": 1
+      },
+      {
+        "productId": 40,
+        "specKey": "Max Efficiency",
+        "specValue": "98.4%",
+        "unit": null,
+        "sortOrder": 2
+      },
+      {
+        "productId": 40,
+        "specKey": "Communications",
+        "specValue": "RS485 / Wi-Fi",
+        "unit": null,
+        "sortOrder": 3
+      },
+      {
+        "productId": 41,
+        "specKey": "Battery Voltage",
+        "specValue": "48 V (LiFePO4 / Lead-Acid)",
+        "unit": null,
+        "sortOrder": 0
+      },
+      {
+        "productId": 41,
+        "specKey": "MPPT Range",
+        "specValue": "120–450 V DC",
+        "unit": null,
+        "sortOrder": 1
+      },
+      {
+        "productId": 41,
+        "specKey": "Transfer Time",
+        "specValue": "< 10 ms UPS Grade",
+        "unit": null,
+        "sortOrder": 2
+      },
+      {
+        "productId": 41,
+        "specKey": "Display",
+        "specValue": "Backlit LCD + App",
+        "unit": null,
+        "sortOrder": 3
+      },
+      {
+        "productId": 42,
+        "specKey": "Battery Bank",
+        "specValue": "24 V (2x 12V)",
+        "unit": null,
+        "sortOrder": 0
+      },
+      {
+        "productId": 42,
+        "specKey": "Charge Controller",
+        "specValue": "60A MPPT",
+        "unit": null,
+        "sortOrder": 1
+      },
+      {
+        "productId": 42,
+        "specKey": "Waveform",
+        "specValue": "Pure Sine Wave",
+        "unit": null,
+        "sortOrder": 2
+      },
+      {
+        "productId": 42,
+        "specKey": "Max PV Input",
+        "specValue": "2200 Wp",
+        "unit": null,
+        "sortOrder": 3
+      },
+      {
+        "productId": 43,
+        "specKey": "Battery Compatibility",
+        "specValue": "48V LiFePO4 (CAN/RS485)",
+        "unit": null,
+        "sortOrder": 0
+      },
+      {
+        "productId": 43,
+        "specKey": "Max Charge Current",
+        "specValue": "100 A",
+        "unit": null,
+        "sortOrder": 1
+      },
+      {
+        "productId": 43,
+        "specKey": "Enclosure",
+        "specValue": "IP65 Die-Cast Aluminium",
+        "unit": null,
+        "sortOrder": 2
+      },
+      {
+        "productId": 43,
+        "specKey": "MPPT Trackers",
+        "specValue": "2 MPPTs",
+        "unit": null,
+        "sortOrder": 3
+      },
+      {
+        "productId": 44,
+        "specKey": "Battery System",
+        "specValue": "12 V Single Battery",
+        "unit": null,
+        "sortOrder": 0
+      },
+      {
+        "productId": 44,
+        "specKey": "Max Solar Input",
+        "specValue": "1000 Wp",
+        "unit": null,
+        "sortOrder": 1
+      },
+      {
+        "productId": 44,
+        "specKey": "Output Waveform",
+        "specValue": "Pure Sine Wave",
+        "unit": null,
+        "sortOrder": 2
+      },
+      {
+        "productId": 44,
+        "specKey": "Overload Protection",
+        "specValue": "Auto-Reset",
+        "unit": null,
+        "sortOrder": 3
+      },
+      {
+        "productId": 45,
+        "specKey": "Phase",
+        "specValue": "Three Phase",
+        "unit": null,
+        "sortOrder": 0
+      },
+      {
+        "productId": 45,
+        "specKey": "Rated Output",
+        "specValue": "8000 W",
+        "unit": null,
+        "sortOrder": 1
+      },
+      {
+        "productId": 45,
+        "specKey": "MPPT Efficiency",
+        "specValue": "99.5%",
+        "unit": null,
+        "sortOrder": 2
+      },
+      {
+        "productId": 45,
+        "specKey": "Grid Standard",
+        "specValue": "CEA / IEC 62109",
+        "unit": null,
+        "sortOrder": 3
+      },
+      {
+        "productId": 46,
+        "specKey": "Chemistry",
+        "specValue": "LiFePO4 (LFP)",
+        "unit": null,
+        "sortOrder": 0
+      },
+      {
+        "productId": 46,
+        "specKey": "Nominal Energy",
+        "specValue": "5.12 kWh (51.2V 100Ah)",
+        "unit": null,
+        "sortOrder": 1
+      },
+      {
+        "productId": 46,
+        "specKey": "Cycle Life",
+        "specValue": "6000 cycles @ 80% DoD",
+        "unit": null,
+        "sortOrder": 2
+      },
+      {
+        "productId": 46,
+        "specKey": "BMS Interface",
+        "specValue": "CAN / RS485",
+        "unit": null,
+        "sortOrder": 3
+      },
+      {
+        "productId": 47,
+        "specKey": "Chemistry",
+        "specValue": "LiFePO4",
+        "unit": null,
+        "sortOrder": 0
+      },
+      {
+        "productId": 47,
+        "specKey": "Nominal Energy",
+        "specValue": "10.24 kWh",
+        "unit": null,
+        "sortOrder": 1
+      },
+      {
+        "productId": 47,
+        "specKey": "Max Continuous Discharge",
+        "specValue": "100 A",
+        "unit": null,
+        "sortOrder": 2
+      },
+      {
+        "productId": 47,
+        "specKey": "Mounting",
+        "specValue": "Floor / Rack Mount",
+        "unit": null,
+        "sortOrder": 3
+      },
+      {
+        "productId": 48,
+        "specKey": "C-Rating",
+        "specValue": "C10 Solar Grade",
+        "unit": null,
+        "sortOrder": 0
+      },
+      {
+        "productId": 48,
+        "specKey": "Nominal Voltage",
+        "specValue": "12 V",
+        "unit": null,
+        "sortOrder": 1
+      },
+      {
+        "productId": 48,
+        "specKey": "Cycle Life",
+        "specValue": "1500 cycles @ 80% DoD",
+        "unit": null,
+        "sortOrder": 2
+      },
+      {
+        "productId": 48,
+        "specKey": "Maintenance",
+        "specValue": "Low-Antimony Alloy",
+        "unit": null,
+        "sortOrder": 3
+      },
+      {
+        "productId": 49,
+        "specKey": "C-Rating",
+        "specValue": "C10",
+        "unit": null,
+        "sortOrder": 0
+      },
+      {
+        "productId": 49,
+        "specKey": "Nominal Voltage",
+        "specValue": "12 V",
+        "unit": null,
+        "sortOrder": 1
+      },
+      {
+        "productId": 49,
+        "specKey": "Electrolyte Volume",
+        "specValue": "High Reserve Tall Tubular",
+        "unit": null,
+        "sortOrder": 2
+      },
+      {
+        "productId": 49,
+        "specKey": "Warranty",
+        "specValue": "60 Months",
+        "unit": null,
+        "sortOrder": 3
+      },
+      {
+        "productId": 50,
+        "specKey": "Type",
+        "specValue": "Sealed AGM VRLA",
+        "unit": null,
+        "sortOrder": 0
+      },
+      {
+        "productId": 50,
+        "specKey": "Nominal Voltage",
+        "specValue": "12 V",
+        "unit": null,
+        "sortOrder": 1
+      },
+      {
+        "productId": 50,
+        "specKey": "Self-Discharge",
+        "specValue": "< 2% per month",
+        "unit": null,
+        "sortOrder": 2
+      },
+      {
+        "productId": 50,
+        "specKey": "Maintenance",
+        "specValue": "Zero Maintenance",
+        "unit": null,
+        "sortOrder": 3
+      },
+      {
+        "productId": 51,
+        "specKey": "Chemistry",
+        "specValue": "LiFePO4",
+        "unit": null,
+        "sortOrder": 0
+      },
+      {
+        "productId": 51,
+        "specKey": "Nominal Voltage",
+        "specValue": "25.6 V (24V System)",
+        "unit": null,
+        "sortOrder": 1
+      },
+      {
+        "productId": 51,
+        "specKey": "Energy",
+        "specValue": "2.56 kWh",
+        "unit": null,
+        "sortOrder": 2
+      },
+      {
+        "productId": 51,
+        "specKey": "Weight",
+        "specValue": "24 kg",
+        "unit": null,
+        "sortOrder": 3
+      },
+      {
+        "productId": 52,
+        "specKey": "Chemistry",
+        "specValue": "LiFePO4",
+        "unit": null,
+        "sortOrder": 0
+      },
+      {
+        "productId": 52,
+        "specKey": "Usable Energy",
+        "specValue": "14.4 kWh (96% DoD)",
+        "unit": null,
+        "sortOrder": 1
+      },
+      {
+        "productId": 52,
+        "specKey": "Protection",
+        "specValue": "IP54 Cabinet",
+        "unit": null,
+        "sortOrder": 2
+      },
+      {
+        "productId": 52,
+        "specKey": "Cycle Life",
+        "specValue": "6000+ cycles",
+        "unit": null,
+        "sortOrder": 3
+      },
+      {
+        "productId": 53,
+        "specKey": "Max DC Voltage",
+        "specValue": "1000 V DC",
+        "unit": null,
+        "sortOrder": 0
+      },
+      {
+        "productId": 53,
+        "specKey": "SPD Class",
+        "specValue": "Type II 40kA",
+        "unit": null,
+        "sortOrder": 1
+      },
+      {
+        "productId": 53,
+        "specKey": "Enclosure",
+        "specValue": "IP65 Polycarbonate",
+        "unit": null,
+        "sortOrder": 2
+      },
+      {
+        "productId": 53,
+        "specKey": "Fuse Holders",
+        "specValue": "4x 15A gPV",
+        "unit": null,
+        "sortOrder": 3
+      },
+      {
+        "productId": 54,
+        "specKey": "Rated Current",
+        "specValue": "63 A",
+        "unit": null,
+        "sortOrder": 0
+      },
+      {
+        "productId": 54,
+        "specKey": "Phase",
+        "specValue": "Three Phase 415V",
+        "unit": null,
+        "sortOrder": 1
+      },
+      {
+        "productId": 54,
+        "specKey": "SPD Protection",
+        "specValue": "Type II 4-Pole AC SPD",
+        "unit": null,
+        "sortOrder": 2
+      },
+      {
+        "productId": 54,
+        "specKey": "Enclosure",
+        "specValue": "IP65 Weatherproof",
+        "unit": null,
+        "sortOrder": 3
+      },
+      {
+        "productId": 55,
+        "specKey": "Rated Current",
+        "specValue": "30 A",
+        "unit": null,
+        "sortOrder": 0
+      },
+      {
+        "productId": 55,
+        "specKey": "Rated Voltage",
+        "specValue": "1500 V DC",
+        "unit": null,
+        "sortOrder": 1
+      },
+      {
+        "productId": 55,
+        "specKey": "Cable Size",
+        "specValue": "4 mm2 / 6 mm2",
+        "unit": null,
+        "sortOrder": 2
+      },
+      {
+        "productId": 55,
+        "specKey": "Protection",
+        "specValue": "IP68 Waterproof",
+        "unit": null,
+        "sortOrder": 3
+      },
+      {
+        "productId": 56,
+        "specKey": "Alloy Grade",
+        "specValue": "6005-T5 Anodized Aluminium",
+        "unit": null,
+        "sortOrder": 0
+      },
+      {
+        "productId": 56,
+        "specKey": "Fasteners",
+        "specValue": "SS304 Stainless Steel",
+        "unit": null,
+        "sortOrder": 1
+      },
+      {
+        "productId": 56,
+        "specKey": "Panel Capacity",
+        "specValue": "Up to 4 Panels",
+        "unit": null,
+        "sortOrder": 2
+      },
+      {
+        "productId": 56,
+        "specKey": "Wind Rating",
+        "specValue": "Up to 180 km/h",
+        "unit": null,
+        "sortOrder": 3
+      },
+      {
+        "productId": 57,
+        "specKey": "Connectivity",
+        "specValue": "2.4 GHz Wi-Fi (802.11 b/g/n)",
+        "unit": null,
+        "sortOrder": 0
+      },
+      {
+        "productId": 57,
+        "specKey": "Interface",
+        "specValue": "RS485 / 4-Pin Aviation",
+        "unit": null,
+        "sortOrder": 1
+      },
+      {
+        "productId": 57,
+        "specKey": "Logging Interval",
+        "specValue": "5 Minutes",
+        "unit": null,
+        "sortOrder": 2
+      },
+      {
+        "productId": 57,
+        "specKey": "Enclosure",
+        "specValue": "IP65 Outdoor",
+        "unit": null,
+        "sortOrder": 3
+      }
+    ],
+    "productImages": [
+      {
+        "id": 11,
+        "productId": 28,
+        "objectKey": "products/28/a4acbe49-8957-4dc3-9cad-98ab42ceefa8.png",
+        "altText": "[Demo] Vikram 550W Mono PERC Half-Cut Solar Panel product illustration",
+        "sortOrder": 0
+      },
+      {
+        "id": 12,
+        "productId": 29,
+        "objectKey": "products/29/7579bb71-379d-4a67-93fd-f2c1fd5dddd4.png",
+        "altText": "[Demo] Waaree 540W Bifacial N-Type TOPCon Panel product illustration",
+        "sortOrder": 0
+      },
+      {
+        "id": 13,
+        "productId": 30,
+        "objectKey": "products/30/b5a8cd93-4aca-4f44-aa51-eead56fc750e.png",
+        "altText": "[Demo] Luminous 450W Mono PERC Solar Module product illustration",
+        "sortOrder": 0
+      },
+      {
+        "id": 14,
+        "productId": 31,
+        "objectKey": "products/31/58f1e16b-a558-4481-b600-f9ac12515a79.png",
+        "altText": "[Demo] Vikram 600W Pro Bifacial Dual-Glass Panel product illustration",
+        "sortOrder": 0
+      },
+      {
+        "id": 15,
+        "productId": 32,
+        "objectKey": "products/32/23ce0d52-40bf-4fe0-ae94-4c3ea8a83cdc.png",
+        "altText": "[Demo] Waaree 335W Polycrystalline 24V Solar Panel product illustration",
+        "sortOrder": 0
+      },
+      {
+        "id": 16,
+        "productId": 33,
+        "objectKey": "products/33/2eee57ec-e061-4628-b517-aa33aeb546fc.png",
+        "altText": "[Demo] Microtek 200W 12V Off-Grid Mono Solar Panel product illustration",
+        "sortOrder": 0
+      },
+      {
+        "id": 17,
+        "productId": 34,
+        "objectKey": "products/34/c120e6e0-2681-4d17-beca-d66431c8a7fb.png",
+        "altText": "[Demo] Havells 500W Half-Cut Mono PERC Solar Panel product illustration",
+        "sortOrder": 0
+      },
+      {
+        "id": 18,
+        "productId": 35,
+        "objectKey": "products/35/3146e26d-1ab3-404a-82d2-631e63046b4c.png",
+        "altText": "[Demo] Luminous 165W 12V Poly Solar Panel product illustration",
+        "sortOrder": 0
+      },
+      {
+        "id": 19,
+        "productId": 36,
+        "objectKey": "products/36/36028a4a-670c-4287-80d9-a316a7847aca.png",
+        "altText": "[Demo] Waaree 100W Semi-Flexible Caravan Solar Panel product illustration",
+        "sortOrder": 0
+      },
+      {
+        "id": 20,
+        "productId": 37,
+        "objectKey": "products/37/f71a776e-fa5c-4736-aec9-3fd7d7a240e4.png",
+        "altText": "[Demo] Vikram 580W N-Type TOPCon High-Yield Panel product illustration",
+        "sortOrder": 0
+      },
+      {
+        "id": 21,
+        "productId": 38,
+        "objectKey": "products/38/4fa4c041-cdd3-41bd-bb1f-30c00c9f4008.png",
+        "altText": "[Demo] Luminous 3kW Single-Phase On-Grid Solar Inverter product illustration",
+        "sortOrder": 0
+      },
+      {
+        "id": 22,
+        "productId": 39,
+        "objectKey": "products/39/9e183638-5902-447f-b9ea-40bd20ba689c.png",
+        "altText": "[Demo] Delta 5kW Dual-MPPT On-Grid String Inverter product illustration",
+        "sortOrder": 0
+      },
+      {
+        "id": 23,
+        "productId": 40,
+        "objectKey": "products/40/b856a706-730f-4b15-a752-7390e3c54b2e.png",
+        "altText": "[Demo] Havells 10kW Three-Phase On-Grid Solar Inverter product illustration",
+        "sortOrder": 0
+      },
+      {
+        "id": 24,
+        "productId": 41,
+        "objectKey": "products/41/5deff84a-557e-4e9f-b95a-3b44340ba476.png",
+        "altText": "[Demo] Luminous 3.5kW Hybrid MPPT Solar Inverter product illustration",
+        "sortOrder": 0
+      },
+      {
+        "id": 25,
+        "productId": 42,
+        "objectKey": "products/42/7700029b-05de-420f-8771-0d3c76094c4c.png",
+        "altText": "[Demo] Microtek 2kW 24V Pure Sine Off-Grid Inverter product illustration",
+        "sortOrder": 0
+      },
+      {
+        "id": 26,
+        "productId": 43,
+        "objectKey": "products/43/8e32498c-60a8-49b4-8361-947f57b978a6.png",
+        "altText": "[Demo] Delta 5kW Smart Hybrid Storage Inverter product illustration",
+        "sortOrder": 0
+      },
+      {
+        "id": 27,
+        "productId": 44,
+        "objectKey": "products/44/cf774212-3e71-4eaa-b5bd-b292b26a23ec.png",
+        "altText": "[Demo] Microtek 1.5kW 12V Home Solar PCU product illustration",
+        "sortOrder": 0
+      },
+      {
+        "id": 28,
+        "productId": 45,
+        "objectKey": "products/45/c68df3eb-14c6-4409-a134-b5e0a1823dc3.png",
+        "altText": "[Demo] Havells 8kW Three-Phase Hybrid Inverter product illustration",
+        "sortOrder": 0
+      },
+      {
+        "id": 29,
+        "productId": 46,
+        "objectKey": "products/46/283ec626-3f1d-445f-aad0-51b22021bf8c.png",
+        "altText": "[Demo] Exide 5.12kWh 48V LiFePO4 Wall-Mount Battery product illustration",
+        "sortOrder": 0
+      },
+      {
+        "id": 30,
+        "productId": 47,
+        "objectKey": "products/47/435e6aa9-aaf3-426f-a5c4-6e7b4c9c58bb.png",
+        "altText": "[Demo] Amaron 10.24kWh LiFePO4 Energy Storage Pack product illustration",
+        "sortOrder": 0
+      },
+      {
+        "id": 31,
+        "productId": 48,
+        "objectKey": "products/48/26c05c1c-a034-467d-9e74-1af651c69a76.png",
+        "altText": "[Demo] Luminous 150Ah C10 Tall Tubular Solar Battery product illustration",
+        "sortOrder": 0
+      },
+      {
+        "id": 32,
+        "productId": 49,
+        "objectKey": "products/49/e8858b6a-dbf0-4260-bb6e-cac70745249a.png",
+        "altText": "[Demo] Exide 200Ah C10 Heavy-Duty Solar Battery product illustration",
+        "sortOrder": 0
+      },
+      {
+        "id": 33,
+        "productId": 50,
+        "objectKey": "products/50/256c22ab-136a-45a2-9653-e9b7ae1d7045.png",
+        "altText": "[Demo] Amaron 120Ah Sealed AGM VRLA Solar Battery product illustration",
+        "sortOrder": 0
+      },
+      {
+        "id": 34,
+        "productId": 51,
+        "objectKey": "products/51/64e8b6ac-9122-4910-93af-3e126d72a354.png",
+        "altText": "[Demo] Exide 2.56kWh 24V LiFePO4 Compact Battery product illustration",
+        "sortOrder": 0
+      },
+      {
+        "id": 35,
+        "productId": 52,
+        "objectKey": "products/52/85d11eda-f548-4c71-a027-68be91f669d8.png",
+        "altText": "[Demo] Amaron 15kWh Stackable Commercial LFP Battery product illustration",
+        "sortOrder": 0
+      },
+      {
+        "id": 36,
+        "productId": 53,
+        "objectKey": "products/53/db0d27cd-646a-462b-bead-977457a297fd.png",
+        "altText": "[Demo] Havells DCDB 4-in-1 1000V Surge Protection Box product illustration",
+        "sortOrder": 0
+      },
+      {
+        "id": 37,
+        "productId": 54,
+        "objectKey": "products/54/53788bcb-7aff-475a-b38f-5d353577883f.png",
+        "altText": "[Demo] Havells ACDB Three-Phase MCB + SPD Box product illustration",
+        "sortOrder": 0
+      },
+      {
+        "id": 38,
+        "productId": 55,
+        "objectKey": "products/55/9fd40005-a2aa-40fc-9fbc-eb3cc47bbffe.png",
+        "altText": "[Demo] Microtek MC4 IP68 Solar Connector Kit (10 Pairs) product illustration",
+        "sortOrder": 0
+      },
+      {
+        "id": 39,
+        "productId": 56,
+        "objectKey": "products/56/c073dbee-e125-4e98-8c50-26e98a4b9de0.png",
+        "altText": "[Demo] Vikram Anodized Aluminium Solar Mounting Rail Kit product illustration",
+        "sortOrder": 0
+      },
+      {
+        "id": 40,
+        "productId": 57,
+        "objectKey": "products/57/998a1ba1-a053-4f1b-ad04-a56370e91759.png",
+        "altText": "[Demo] Delta Wi-Fi Solar Inverter Telemetry Data Logger product illustration",
+        "sortOrder": 0
+      }
+    ],
+    "productSubsidies": []
+  }
+}
